@@ -1,5 +1,7 @@
 # Análise de Sentimentos usando Streamlit e Transformers
 
+![Dashboard do Projeto](images/dashboard.png)
+
 Este repositório contém o trabalho da disciplina de Deep Learning.
 
 ## Como rodar o projeto
